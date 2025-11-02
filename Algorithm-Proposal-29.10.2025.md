@@ -28,6 +28,7 @@ The algorithm:
 6)	The following example steps assume that N is a small integer, so we can analyse every single network configuration. 
 7)	Choose one configuration to start with.
 8)	Generate, M random origin-destination (OD) pairs representing where commuters might start and end, while traveling across this network:
+ .	Start and end must be existing bus stops. If they are random GPS coordinates, the comparison between different network configurations' max. latencies would be affected by how lucky they get with a random start/end coordinate assignment.
  .	Make sure that none of the OD pairs share the origin AND the destination with another pair, to avoid unnecessary duplicates
  .	Our strategy for selecting origin and destination can be:
  .	Option A: only start and end at bus stops
