@@ -31,8 +31,8 @@ The algorithm:
     *  Start and end must be existing bus stops. If they are random GPS coordinates, the comparison between different network configurations' max. latencies would be affected by how lucky they get with a random start/end coordinate assignment.
     *  Make sure that none of the OD pairs share the origin AND the destination with another pair, to avoid unnecessary duplicates
     *  Our strategy for selecting origin and destination can be:
-    *  Option A: only start and end at bus stops
-    *  Option B: Start at random GPS locations (can walk to/from a bus stop)
+        *  Option A: only start and end at bus stops
+        *  Option B: Start at random GPS locations (can walk to/from a bus stop)
 9)	Run A* (or another search algorithm) on each OD pair to find the shortest path from the origin to the destination, using this specific network configuration
 10)	Apply a transfer penalty to each OD path that was found
     *  Transfer penalty occurs when a person must walk between different bus lines (or different modes of transport in future versions of the algorithm). 
