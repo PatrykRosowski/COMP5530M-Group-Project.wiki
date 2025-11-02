@@ -10,21 +10,21 @@ In this example, we assume the following:
 
 The algorithm:
 1)	Randomly select a start and an end point for B1 (points A and B), such that:
--	Points are distanced from each other by at least X metres
--	Optional: Each point is in a specific area of a city, defined through GPS coordinates and/or population density
+    *  Points are distanced from each other by at least X metres
+    *  Optional: Each point is in a specific area of a city, defined through GPS coordinates and/or population density
 2)	Find the Minimum Eccentricity Shortest Path (MESP) between points A and B, using an approximation algorithm
 3)	Repeat steps 1 and 2, N times, to obtain N different MESPs for B1
 4)	Repeat steps 1 – 3 for line B2
 5)	This gives us N2 possible combinations of obtained MESPs. i.e. possible configurations of the public transport network involving B1 and B2. 
-    * There are ways to avoid dealing with combinatorial explosion from step 6 onwards:
-    *  Limit the size of N
-    *  Use random sampling (e.g. only N/2 pairs of MESPs are considered)
-    *  Use greedy pairing
-    *  Pick B1 route with lowest MESP eccentricity or max latency
-    *  Greedily select the best B2 route that, when combined with B1, gives lowest max latency
-    *  Use a genetic algorithm
-    *  Start with a smaller population of random B1 + B2 MESP combinations
-    *  Run for several generations and evaluate their fitness (latency)
+    *  There are ways to avoid dealing with combinatorial explosion from step 6 onwards:
+        *  Limit the size of N
+        *  Use random sampling (e.g. only N/2 pairs of MESPs are considered)
+        *  Use greedy pairing
+            *  Pick B1 route with lowest MESP eccentricity or max latency
+            *  Greedily select the best B2 route that, when combined with B1, gives lowest max latency
+        *  Use a genetic algorithm
+            *  Start with a smaller population of random B1 + B2 MESP combinations
+            *  Run for several generations and evaluate their fitness (latency)
 6)	The following example steps assume that N is a small integer, so we can analyse every single network configuration. 
 7)	Choose one configuration to start with.
 8)	Generate, M random origin-destination (OD) pairs representing where commuters might start and end, while traveling across this network:
