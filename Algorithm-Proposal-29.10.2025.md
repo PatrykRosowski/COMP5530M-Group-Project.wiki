@@ -10,8 +10,8 @@ In this example, we assume the following:
 
 The algorithm:
 1)	Randomly select a start and an end point for B1 (points A and B), such that:
- .	Points are distanced from each other by at least X metres
- .	Optional: Each point is in a specific area of a city, defined through GPS coordinates and/or population density
+*  .	Points are distanced from each other by at least X metres
+*  .	Optional: Each point is in a specific area of a city, defined through GPS coordinates and/or population density
 2)	Find the Minimum Eccentricity Shortest Path (MESP) between points A and B, using an approximation algorithm
 3)	Repeat steps 1 and 2, N times, to obtain N different MESPs for B1
 4)	Repeat steps 1 – 3 for line B2
