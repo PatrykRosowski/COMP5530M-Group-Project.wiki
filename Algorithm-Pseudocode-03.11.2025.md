@@ -170,6 +170,6 @@ function estimate_cost_fn(start, goal):
     goal_coord = G.nodes[goal]["gps"]
 
     distance = straight_line_distance(start_coord, goal_coord)
-    # For a heuristic to be admissible in A*, the estimated cost of getting to the goal must overestimate the actual cost. Because of it, we should pick the average_speed to be equal to or less than the walking speed.
+    # For a heuristic to be admissible in A*, the estimated cost of getting to the goal must never overestimate the actual cost. Because of it, we should pick the average_speed to be equal to or less than the walking speed.
     return distance / average_speed
 ```
