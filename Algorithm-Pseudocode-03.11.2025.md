@@ -1,13 +1,13 @@
 ## Definitions and assumptions:
--	G = a directed graph of roads and existing bus stops.
+-	`G` = a directed graph of roads and existing bus stops.
 -	Nodes have attributes: "id", "gps", "line", "mode" (mode of transport).
 -	Edges have attribute: "travel_time" (in minutes).
--	modes = a dictionary where keys are transport modes and values are the number of lines (e.g. {"bus": 2, "tram": 1}).
--	N = number of candidate route options per line
--	M = number of origin-destination pairs to test per configuration
--	A = start of a candidate route for a given transport line
--	B = end of a candidate route for a given transport line
--	X = minimum distance between A and B for any route candidate
+-	`modes` = a dictionary where keys are transport modes and values are the number of lines (e.g. {"bus": 2, "tram": 1}).
+-	`N` = number of candidate route options per line
+-	`M` = number of origin-destination pairs to test per configuration
+-	`A` = start of a candidate route for a given transport line
+-	`B` = end of a candidate route for a given transport line
+-	`X` = minimum distance between A and B for any route candidate
 -	Transfer penalty occurs when switching to/from a different line or mode of transport, or to/from walking, for example:
     * From one bus line to another
     * From bus line to a tram line
@@ -18,11 +18,11 @@
 -	The original paper on [Yen's k-shortest-path algorithm](https://en.wikipedia.org/wiki/Yen%27s_algorithm) (used in the compute_mesp() function) can be found [here](https://people.csail.mit.edu/minilek/yen_kth_shortest.pdf)
 
 ## Things to potentially keep in mind for later versions: 
-- Points A and B may have to be limited to specific parts of the city with a larger population 
+- Points `A` and `B` may have to be limited to specific parts of the city with a larger population 
 - We may have to limit which parts of the city the path can go through so that we don't get an unnecessary overlap between two different lines
-- For larger values of N, we cannot evaluate every single network configuration, so we will eventually have to use some approximation algorithm within the generate_network_configurations() function
+- For larger values of N, we cannot evaluate every single network configuration, so we will eventually have to use some approximation algorithm within the `generate_network_configurations()` function
 - For Minimum Eccentricity Shortest Path (MESP), we might have to pre-process the nodes list and limit them to only the most important landmarks when checking the eccentricity of candidadte paths. For a high number of nodes, path searching between all nodes and MESP may take a huge amount of time and memory. But for small MVP, we can stick to running Dijkstra for all nodes.
-- The current version of the compute_mesp() function is highly unoptimised and will require more work to reduce its time complexity. 
+- The current version of the `compute_mesp()` function is highly unoptimised and will require more work to reduce its time complexity. 
 
 ## Pseudocode
 
