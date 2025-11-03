@@ -22,6 +22,7 @@
 - We may have to limit which parts of the city the path can go through so that we don't get an unnecessary overlap between two different lines
 - For larger values of N, we cannot evaluate every single network configuration, so we will eventually have to use some approximation algorithm within the generate_network_configurations() function
 - For Minimum Eccentricity Shortest Path (MESP), we might have to pre-process the nodes list and limit them to only the most important landmarks when checking the eccentricity of candidadte paths. For a high number of nodes, path searching between all nodes and MESP may take a huge amount of time and memory. But for small MVP, we can stick to running Dijkstra for all nodes.
+- The current version of the compute_mesp() function is highly unoptimised and will require more work to reduce its time complexity. 
 
 ## Pseudocode
 
