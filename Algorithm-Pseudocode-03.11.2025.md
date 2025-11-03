@@ -9,9 +9,9 @@
 -	B = end of a candidate route for a given transport line
 -	X = minimum distance between A and B for any route candidate
 -	Transfer penalty occurs when switching to/from a different line or mode of transport, or to/from walking, for example
-* From one bus line to another
-* From bus line to a tram line
-* From tube line to walking etc.
+    * From one bus line to another
+    * From bus line to a tram line
+    * From tube line to walking etc.
 -	A* pathfinding comes from the rustworkx library and we customise it with our own cost function
 -	When testing each network configuration, origin/destination (OD) pairs for commuters are chosen from existing nodes rather than random GPS coordinates:
 o	If start and stop were chosen from random GPS coordinates, the maximum latency found would be dependent on luck when running a random number generator. This would not accurately represent the maximum latency in a given network configuration. Hence, start and stop should be the nodes.
