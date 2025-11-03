@@ -102,6 +102,23 @@ function compute_mesp(G, A, B):
     return best_path
 ```
 
+### shortest_distance_to_path()
+
+```
+function shortest_distance_to_path(G, node, path):
+'''
+This function is just a placeholder. It is extremely inefficient and I will need to spend more time looking at real-life implementations of the algorithms that find MESP.
+'''
+
+    min_distance = infinity
+    for each path_node in path:
+        # shortest_path_length can be any pathfinding algorithm in this draft version
+        distance = shortest_path_length(G, node, path_node)
+        if distance < min_distance:
+            min_distance = distance
+    return min_distance
+```
+
 ### generate_network_configurations()
 
 ```
