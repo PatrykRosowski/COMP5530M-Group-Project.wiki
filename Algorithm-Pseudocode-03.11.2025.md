@@ -14,7 +14,7 @@
     * From tube line to walking etc.
 -	A* pathfinding comes from the rustworkx library and we customise it with our own cost function
 -	When testing each network configuration, origin/destination (OD) pairs for commuters are chosen from existing nodes rather than random GPS coordinates:
-o	If start and stop were chosen from random GPS coordinates, the maximum latency found would be dependent on luck when running a random number generator. This would not accurately represent the maximum latency in a given network configuration. Hence, start and stop should be the nodes.
+* If start and stop were chosen from random GPS coordinates, the maximum latency found would be dependent on luck when running a random number generator. This would not accurately represent the maximum latency in a given network configuration. Hence, start and stop should be the nodes.
 -	The original paper on [Yen's k-shortest-path algorithm](https://en.wikipedia.org/wiki/Yen%27s_algorithm) (used in the compute_mesp() function) can be found [here](https://people.csail.mit.edu/minilek/yen_kth_shortest.pdf)
 
 ## Things to potentially keep in mind for later versions: 
