@@ -8,7 +8,7 @@
 -	A = start of a candidate route for a given transport line
 -	B = end of a candidate route for a given transport line
 -	X = minimum distance between A and B for any route candidate
--	Transfer penalty occurs when switching to/from a different line or mode of transport, or to/from walking, for example
+-	Transfer penalty occurs when switching to/from a different line or mode of transport, or to/from walking, for example:
     * From one bus line to another
     * From bus line to a tram line
     * From tube line to walking etc.
