@@ -2,7 +2,7 @@
 -	G = a directed graph of roads and existing bus stops.
 -	Nodes have attributes: "id", "gps", "line", "mode" (mode of transport).
 -	Edges have attribute: "travel_time" (in minutes).
--	modes = A dictionary where keys are transport modes (e.g. "bus", "tram"), and values are the number of lines (e.g. {"bus": 2, "tram": 1}).
+-	modes = a dictionary where keys are transport modes (e.g. "bus", "tram"), and values are the number of lines (e.g. {"bus": 2, "tram": 1}).
 -	N = number of candidate route options per line
 -	M = number of origin-destination pairs to test per configuration
 -	A = start of a candidate route for a given transport line
