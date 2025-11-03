@@ -111,7 +111,7 @@ Since this is an NP-hard problem, we will eventually need to modify this functio
 '''
 
     # Create all network combinations by picking one candidate per line per mode
-    return cartesian_product_of(all_line_candidates [mode][line] for each mode and line)
+    return cartesian_product_of(all_line_candidates[mode][line] for each mode and line)
 ```
 
 ### generate_od_pairs()
