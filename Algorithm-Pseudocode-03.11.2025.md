@@ -53,7 +53,7 @@ function main(G, modes: dict, N, M, X, Y):
         max_latency = 0
 
         for (origin, destination) in od_pairs:
-            path = rustworkx.astar_shortest_path(G, origin, destination, edge_cost_fn, estimate_cost_fn )
+            path = rustworkx.astar_shortest_path(G, origin, destination, edge_cost_fn, estimate_cost_fn)
             latency = calculate_path_latency(G, path, transfer_penalty)        
     
         if latency > max_latency:
