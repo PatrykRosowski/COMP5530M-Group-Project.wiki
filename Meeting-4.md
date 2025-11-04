@@ -11,6 +11,7 @@ Tom:
 Ungku:
 
 Patryk:
+* Drafted the initial algorithm proposal
 
 Srinath:
 
@@ -26,6 +27,8 @@ Tom:
 Ungku:
 
 Patryk:
+* Write the initial pseudocode of our algorithm
+* Start working on UML diagrams of our software architecture
 
 Srinath:
 
