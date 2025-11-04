@@ -7,6 +7,7 @@
   - [Meeting 3](Meeting-3)
   - [Algorithm Proposal 29.10.2025](Algorithm-Proposal-29.10.2025)
 - Week 6
+  - [Meeting 4](Meeting-4)
   - [Algorithm Pseudocode 03.11.2025](Algorithm-Pseudocode-03.11.2025)
 
 # Technical Details
