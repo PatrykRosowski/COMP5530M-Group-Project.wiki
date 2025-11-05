@@ -30,6 +30,7 @@ Ungku:
 Patryk:
 * Improve the peudocode for `compute_mesp()` to improve its time complexity
 * Continue looking into the overall architecture and UML diagrams
+* Find out why finding MESP is a difficult problem on directed graphs, from a theoretical standpoint
 
 Srinath:
 
