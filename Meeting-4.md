@@ -11,7 +11,7 @@ Tom:
 Ungku:
 
 Patryk:
-* Written the initial pseudocode of our algorithm
+* Written the initial pseudocode for our algorithm
 
 Srinath:
 
