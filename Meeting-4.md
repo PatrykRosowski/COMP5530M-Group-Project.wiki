@@ -27,6 +27,8 @@ Tom:
 Ungku:
 
 Patryk:
+* Improve the peudocode for `compute_mesp()` to improve its time complexity
+* Continue looking into the overall architecture and UML diagrams
 
 Srinath:
 
