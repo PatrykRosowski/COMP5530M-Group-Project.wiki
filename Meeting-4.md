@@ -31,7 +31,6 @@ Patryk:
 * Improve the peudocode for `compute_mesp()` to improve its time complexity
 * Refactor the pseudocode to accept extra input that allows users to specify the start and end point/region for a specific line
 * Continue looking into the overall architecture and UML diagrams
-* Find out why finding MESP is a difficult problem on directed graphs, from a theoretical standpoint
 
 Srinath:
 
