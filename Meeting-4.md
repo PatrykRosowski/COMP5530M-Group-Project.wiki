@@ -12,6 +12,7 @@ Ungku:
 
 Patryk:
 * Written the initial pseudocode for our algorithm
+* Started looking into architectural decisions for our software
 
 Srinath:
 
