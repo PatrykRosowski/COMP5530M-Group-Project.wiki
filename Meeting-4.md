@@ -20,10 +20,21 @@ Matthew:
 
 ## Discussion
 
+* Discussed Matthews ideas of translating longitude and latitude into a usable topology.
+* Trying to solve MESP on a weight directed graph - Dibyayan said this isnt something he knows about.
+* Moving forwards from MESP algorithm onto ones like Yens algorithm.
+* Try to look at bot realism and graph theory in the project:
+  * When generating a graph is our algorithm actually performing optimally?
+  * Need to show we have thought about performance.
+  * Does algorithm work for all graphs?
+  * Need to justify each component of the project.
 
 ## Next Steps
 
 Tom:
+* Finish graph edges through nearby neighbours, make each relation bi-directional.
+* Format graph output using `networkx`.
+* Test graph generation.
 
 Ungku:
 
