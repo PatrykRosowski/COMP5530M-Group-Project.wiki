@@ -9,6 +9,8 @@
 - Week 6
   - [Meeting 4](Meeting-4)
   - [Algorithm Pseudocode 03.11.2025](Algorithm-Pseudocode-03.11.2025)
+- Week 7
+  - [Components and modules proposal 11.11.2025](Components and modules proposal 11.11.2025)
 
 # Technical Details
 - [Version Control](Git-Convention)
