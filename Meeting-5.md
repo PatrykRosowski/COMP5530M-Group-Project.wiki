@@ -11,6 +11,7 @@ Patryk:
 Srinath:
 
 Matthew:
+* Reviewed psuedocode and performed related calculations.
 
 ## Discussion
 
@@ -25,9 +26,12 @@ Tom:
 Ungku:
 
 Patryk:
+* Expanding pseudocode
 
 Srinath:
+* Correct weightings for bus graph from distance to time
+* Formalising problem definition
 
 Matthew:
-
+* Investigate whether there is a theoretical approach to reduce the running time
 
