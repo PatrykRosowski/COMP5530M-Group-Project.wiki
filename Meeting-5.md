@@ -7,6 +7,7 @@ Tom:
 Ungku:
 
 Patryk:
+* Proposal for the component/module architecture
 
 Srinath:
 
