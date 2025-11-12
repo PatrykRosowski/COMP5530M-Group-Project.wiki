@@ -15,6 +15,8 @@ Patryk:
 * Started looking into architectural decisions for our software
 
 Srinath:
+* Attempt at formalisation of the topic
+* Background research (public transport modelling, MESP and eccentrisity)
 
 Matthew:
 
@@ -44,6 +46,8 @@ Patryk:
 * Continue looking into the overall architecture and UML diagrams
 
 Srinath:
+* Rigorous formalisation of problem statement
+* Assistance with graph creation, and analysis on best method to define the graph (vertices, edges, latency)
 
 Matthew:
 
