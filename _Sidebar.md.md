@@ -16,3 +16,4 @@
 # Technical Details
 - [Version Control](Git-Convention)
 - [Implementation Details](Technical-Implementation-Details)
+- [Components and modules](Components-and-modules
