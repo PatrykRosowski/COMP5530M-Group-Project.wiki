@@ -10,6 +10,9 @@ Patryk:
 * Proposal for the component/module architecture
 
 Srinath:
+* Proposal for a formalisation (discussed and collectively decided in the meeting)
+* Additional research
+* Working on prototype graph creation with Tom
 
 Matthew:
 * Reviewed psuedocode and performed related calculations.
@@ -33,7 +36,8 @@ Patryk:
 
 Srinath:
 * Correct weightings for bus graph from distance to time
-* Formalising problem definition
+* Final formalisation of problem definition, and submitting a this document to group and Dr. Dibyayan before next meeting
+* Looking into Scoping Document
 
 Matthew:
 * Investigate whether there is a theoretical approach to reduce the running time
