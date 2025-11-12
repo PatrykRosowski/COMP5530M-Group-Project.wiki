@@ -18,6 +18,7 @@ Matthew:
 
 Tom:
 * Document data folder
+* Correct weightings for bus graph from distance to time
 
 Ungku:
 
