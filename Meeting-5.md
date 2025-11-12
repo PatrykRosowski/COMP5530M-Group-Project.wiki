@@ -26,7 +26,9 @@ Tom:
 Ungku:
 
 Patryk:
-* Expanding pseudocode
+* Extend the pseudocode to allow for:
+    - User input that defines the start and end of specific transport lines
+    - Translating our existing algorithm's results into paths that use real roads, to be displayed to the user. 
 
 Srinath:
 * Correct weightings for bus graph from distance to time
