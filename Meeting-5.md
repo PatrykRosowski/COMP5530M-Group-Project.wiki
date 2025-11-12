@@ -17,6 +17,7 @@ Matthew:
 ## Next Steps
 
 Tom:
+* Document data folder
 
 Ungku:
 
