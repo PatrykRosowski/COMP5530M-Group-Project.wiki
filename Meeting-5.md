@@ -14,6 +14,8 @@ Matthew:
 
 ## Discussion
 
+* https://osmnx.readthedocs.io/en/stable/user-reference.html#osmnx.routing.shortest_path - return openstreetmaps nodes which it needs to travel in order to find shortest path between origin-dest
+
 ## Next Steps
 
 Tom:
