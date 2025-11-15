@@ -129,7 +129,7 @@ of the path. This is a MESP-inspired variant with predetermined endpoints.
 ```
 function shortest_distance_to_path(G, node, path):
 '''
-This function is just a placeholder. It is extremely inefficient and I will need to spend more time looking at real-life implementations of the algorithms that find MESP.
+Ideally, this function should be improved at some point. It is highly inefficient and creates a bottle neck in terms of time commplexity.
 '''
 
     min_distance = infinity
