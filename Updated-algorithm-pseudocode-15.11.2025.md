@@ -2,12 +2,12 @@
 <summary><strong>Changes in This Version</strong></summary>
 
 - **Added optional user-defined endpoints for transport lines.**
-  - New dictionary `user_line_endpoints` allows specifying `(A, B)` for any `line_id`.
-  - Lines not included use randomly generated endpoints.
+  - New dictionary `user_line_endpoints`, accepted as input, allows specifying `(A, B)` for any `line_id`.
+  - Transport lines that are not included in `user_line_endpoints` use randomly generated endpoints.
 
 - **Updated the structure of `modes`.**
   - `modes` now maps each transport mode to a list of explicit line IDs (e.g., `"bus_1"`).
-  - Replaces the previous integer count per mode.
+  - Replaces the previous integer count per mode, where integer specified the number of lines.
 
 - **Revised candidate-storage structure.**
   - `all_line_candidates[mode]` is now a dictionary keyed by `line_id`.
@@ -16,19 +16,18 @@
 - **Renamed and clarified the MESP-like path function.**
   - `compute_mesp` renamed to `compute_least_eccentric_path`.
   - Now explicitly documented as a MESP-inspired method with fixed endpoints.
+  - The original name was misleading, as the classic MESP problem does not use pre-defined start and end points.
 
 - **Introduced the street-level graph `G_street`.**
-  - Passed into `main()` to support generation of map-ready polylines.
-  - Assumptions updated to require node mapping between `G` and `G_street`.
+  - Passed into `main()` to support generation of polylines representing paths that use real-world streets.
+  - `Definitions and assumptions` updated to require node mapping between `G` and `G_street`.
 
 - **Extended `main()` to produce visualisation output.**
-  - Added call to `translate_config_to_map_paths(G_street, best_config)` at the end.
+  - Added a call to `translate_config_to_map_paths(G_street, best_config)` at the end.
   - `main()` now returns `(best_config, best_latency, map_output)`.
 
-- **Added a placeholder function for map-path translation.**
-  - `translate_config_to_map_paths` defined as a black-box step.
-  - Implementation deferred to the frontend/visualisation team.
-
+- **Added a placeholder function for translation between a proposed transport network config and a real world map.**
+  - `translate_config_to_map_paths` defined as a black-box due to my lack of familiarity with NetworkX and Leaflet.
 </details>
 
 <details>
