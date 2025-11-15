@@ -16,7 +16,7 @@
 -	When testing each network configuration, origin/destination (OD) pairs for commuters are chosen from existing nodes rather than random GPS coordinates:
     * If start and stop were chosen from random GPS coordinates, the maximum latency found would be dependent on luck when running a random number generator. This would not accurately represent the maximum latency in a given network configuration. Hence, start and stop should be nodes.
 -	The original paper on [Yen's k-shortest-path algorithm](https://en.wikipedia.org/wiki/Yen%27s_algorithm) (used in the compute_mesp() function) can be found [here](https://people.csail.mit.edu/minilek/yen_kth_shortest.pdf)
--     `user_line_endpoints` (optional dictionary) = a dictionary where each key is a line_id (e.g. "bus_1")
+- `user_line_endpoints` (optional dictionary) = a dictionary where each key is a line_id (e.g. "bus_1")
   and each value is a tuple (A, B), where A and B are node IDs in G that define the start and
   end of that transport line. If a given line_id is not present in this dictionary, A and B
   for that line are selected randomly. Validation that the user either supplies both
