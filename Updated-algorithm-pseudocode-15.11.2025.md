@@ -1,4 +1,38 @@
-## Definitions and assumptions:
+<details>
+<summary><strong>Changes in This Version</strong></summary>
+
+- **Added optional user-defined endpoints for transport lines.**
+  - New dictionary `user_line_endpoints` allows specifying `(A, B)` for any `line_id`.
+  - Lines not included use randomly generated endpoints.
+
+- **Updated the structure of `modes`.**
+  - `modes` now maps each transport mode to a list of explicit line IDs (e.g., `"bus_1"`).
+  - Replaces the previous integer count per mode.
+
+- **Revised candidate-storage structure.**
+  - `all_line_candidates[mode]` is now a dictionary keyed by `line_id`.
+  - Supports the new `modes` structure and simplifies configuration processing.
+
+- **Renamed and clarified the MESP-like path function.**
+  - `compute_mesp` renamed to `compute_least_eccentric_path`.
+  - Now explicitly documented as a MESP-inspired method with fixed endpoints.
+
+- **Introduced the street-level graph `G_street`.**
+  - Passed into `main()` to support generation of map-ready polylines.
+  - Assumptions updated to require node mapping between `G` and `G_street`.
+
+- **Extended `main()` to produce visualisation output.**
+  - Added call to `translate_config_to_map_paths(G_street, best_config)` at the end.
+  - `main()` now returns `(best_config, best_latency, map_output)`.
+
+- **Added a placeholder function for map-path translation.**
+  - `translate_config_to_map_paths` defined as a black-box step.
+  - Implementation deferred to the frontend/visualisation team.
+
+</details>
+
+<details>
+<summary><strong>Definitions and assumptions</strong></summary>
 -	`G` = a directed graph of vertices (existing public transport stops) and edges (connections between stops, with weights representing time of travel).
 - `G_street` = a separate street-level graph (e.g. built using OSMnx) used to translate
   abstract network paths into real road polylines for map display. It is passed into main()
@@ -27,13 +61,16 @@
 - It is assumed that each node in `G` that appears in a candidate path can be mapped
   to a corresponding node in `G_street` (for example, by using the same node IDs or a
   separate mapping table).
+</details>
 
-## Things to potentially keep in mind for later versions: 
+<details>
+<summary><strong>Things to potentially keep in mind for later versions</summary></strong>
 - Points `A` and `B` may have to be limited to specific parts of the city with a larger population 
 - We may have to limit which parts of the city the path can go through so that we don't get an unnecessary overlap between two different lines
 - For larger values of N, we cannot evaluate every single network configuration, so we will eventually have to use some approximation algorithm within the `generate_network_configurations()` function
 - When checking the eccentricity of a candidate path for a specific transport line, we might have to pre-process the nodes list and limit them to only the most important landmarks. For a high number of nodes, path searching between all nodes and the candidate path may take a huge amount of time and memory. But for small MVP, we can stick to running Dijkstra for all nodes.
 - The current version of the `compute_least_eccentric_path()` function is highly unoptimised and will require more work to reduce its time complexity. 
+</details>
 
 ## Pseudocode
 
@@ -218,3 +255,12 @@ function estimate_cost_fn(start, goal):
     # For a heuristic to be admissible in A*, the estimated cost of getting to the goal must never overestimate the actual cost. Because of it, we should pick the average_speed to be equal to or less than the walking speed.
     return distance / average_speed
 ```
+
+### translate_config_to_map_paths()
+
+function translate_config_to_map_paths(G_street, config):
+    '''
+    Placeholder: converts the abstract network configuration 'config'
+    into a list of polylines using G_street.
+    '''
+    return map_output
