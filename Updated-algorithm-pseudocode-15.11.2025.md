@@ -26,7 +26,7 @@
   - Added a call to `translate_config_to_map_paths(G_street, best_config)` at the end.
   - `main()` now returns `(best_config, best_latency, map_output)`.
 
-- **Added a placeholder function for translation between a proposed transport network config and a real world map.**
+- **Added a placeholder function for translation between a proposed transport network config and a real-world map.**
   - `translate_config_to_map_paths` defined as a black-box due to my lack of familiarity with NetworkX and Leaflet.
 </details>
 
@@ -59,8 +59,7 @@
   for that line are selected randomly. Validation that the user either supplies both
   A and B or none is assumed to happen outside this pseudocode (e.g. in the business logic component).
 - It is assumed that each node in `G` that appears in a candidate path can be mapped
-  to a corresponding node in `G_street` (for example, by using the same node IDs or a
-  separate mapping table).
+  to a corresponding node in `G_street`.
 </details>
 
 <details>
@@ -173,7 +172,7 @@ of the path. This is a MESP-inspired variant with predetermined endpoints.
 ```
 function shortest_distance_to_path(G, node, path):
 '''
-Ideally, this function should be improved at some point. It is highly inefficient and creates a bottle neck in terms of time commplexity.
+Ideally, this function should be improved at some point. It is highly inefficient and creates a bottleneck in terms of time complexity.
 '''
 
     min_distance = infinity
