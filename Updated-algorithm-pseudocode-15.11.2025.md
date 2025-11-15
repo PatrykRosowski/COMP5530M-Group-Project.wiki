@@ -15,7 +15,7 @@
 -	A* pathfinding comes from the rustworkx library and we customise it with our own cost function
 -	When testing each network configuration, origin/destination (OD) pairs for commuters are chosen from existing nodes rather than random GPS coordinates:
     * If start and stop were chosen from random GPS coordinates, the maximum latency found would be dependent on luck when running a random number generator. This would not accurately represent the maximum latency in a given network configuration. Hence, start and stop should be nodes.
--	The original paper on [Yen's k-shortest-path algorithm](https://en.wikipedia.org/wiki/Yen%27s_algorithm) (used in the compute_mesp() function) can be found [here](https://people.csail.mit.edu/minilek/yen_kth_shortest.pdf)
+-	The original paper on [Yen's k-shortest-path algorithm](https://en.wikipedia.org/wiki/Yen%27s_algorithm) (used in the compute_least_eccentric_path() function) can be found [here](https://people.csail.mit.edu/minilek/yen_kth_shortest.pdf)
 - `user_line_endpoints` (optional) = a dictionary where each key is a line_id (e.g. "bus_1")
   and each value is a tuple (A, B), where A and B are node IDs in G that define the start and
   end of that transport line. If a given line_id is not present in this dictionary, A and B
@@ -29,7 +29,7 @@
 - We may have to limit which parts of the city the path can go through so that we don't get an unnecessary overlap between two different lines
 - For larger values of N, we cannot evaluate every single network configuration, so we will eventually have to use some approximation algorithm within the `generate_network_configurations()` function
 - When checking the eccentricity of a candidate path for a specific transport line, we might have to pre-process the nodes list and limit them to only the most important landmarks. For a high number of nodes, path searching between all nodes and the candidate path may take a huge amount of time and memory. But for small MVP, we can stick to running Dijkstra for all nodes.
-- The current version of the `compute_mesp()` function is highly unoptimised and will require more work to reduce its time complexity. 
+- The current version of the `compute_least_eccentric_path()` function is highly unoptimised and will require more work to reduce its time complexity. 
 
 ## Pseudocode
 
@@ -50,7 +50,7 @@ function main(G, modes: dict, N, M, X, Y, user_line_endpoints=None):
                     (A, B) = user_line_endpoints[line_id]
                 else:
                     (A, B) = select_random_nodes(G, X, mode)
-                path = compute_mesp (G, A, B)
+                path = compute_least_eccentric_path (G, A, B)
                 line_candidates.append(path)
             all_line_candidates[mode][line_id] = line_candidates
 
@@ -96,10 +96,10 @@ function select_random_nodes(G, X, mode):
     return valid_pairs[index]
 ```
 
-### compute_mesp()
+### compute_least_eccentric_path()
 
 ```
-function compute_mesp(G, A, B):
+function compute_least_eccentric_path(G, A, B):
 
     k_paths = yen_k_shortest_paths(G, A, B, k=5) 
 
