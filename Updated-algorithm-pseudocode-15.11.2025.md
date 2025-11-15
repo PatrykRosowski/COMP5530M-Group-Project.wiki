@@ -100,6 +100,11 @@ function select_random_nodes(G, X, mode):
 
 ```
 function compute_least_eccentric_path(G, A, B):
+'''
+Given fixed endpoints A and B, this function selects the path between A and B
+(from a small set of candidate shortest paths) that minimises the eccentricity
+of the path. This is a MESP-inspired variant with predetermined endpoints.
+'''
 
     k_paths = yen_k_shortest_paths(G, A, B, k=5) 
 
