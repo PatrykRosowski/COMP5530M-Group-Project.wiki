@@ -1,5 +1,8 @@
 ## Definitions and assumptions:
--	`G` = a directed graph of roads and existing bus stops.
+-	`G` = a directed graph of vertices (existing public transport stops) and edges (connections between stops, with weights representing time of travel).
+- `G_street` = a separate street-level graph (e.g. built using OSMnx) used to translate
+  abstract network paths into real road polylines for map display. It is passed into main()
+  so that the final configuration can be rendered visually on the frontend.
 -	Nodes have attributes: "id", "gps", "line", "mode" (mode of transport).
 -	Edges have attribute: "travel_time" (in minutes).
 -	`modes` = a dictionary where keys are transport modes and values are lists of line IDs for that mode. For example: {"bus": ["bus_1", "bus_2"], "tram": ["tram_1"]}.
@@ -21,8 +24,9 @@
   end of that transport line. If a given line_id is not present in this dictionary, A and B
   for that line are selected randomly. Validation that the user either supplies both
   A and B or none is assumed to happen outside this pseudocode (e.g. in the business logic component).
-
-
+- It is assumed that each node in `G` that appears in a candidate path can be mapped
+  to a corresponding node in `G_street` (for example, by using the same node IDs or a
+  separate mapping table).
 
 ## Things to potentially keep in mind for later versions: 
 - Points `A` and `B` may have to be limited to specific parts of the city with a larger population 
@@ -36,7 +40,7 @@
 ### main()
 
 ```
-function main(G, modes: dict, N, M, X, Y, user_line_endpoints=None):
+function main(G, G_street, modes: dict, N, M, X, Y, user_line_endpoints=None):
     all_line_candidates = {} 
 
     for mode in modes:
@@ -75,7 +79,9 @@ function main(G, modes: dict, N, M, X, Y, user_line_endpoints=None):
             best_latency = max_latency
             best_config = config
 
-    return best_config, best_latency
+    map_output = translate_config_to_map_paths(G_street, best_config)
+    return best_config, best_latency, map_output
+
 ```
 
 ### select_random_nodes()
