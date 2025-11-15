@@ -16,7 +16,7 @@
 -	When testing each network configuration, origin/destination (OD) pairs for commuters are chosen from existing nodes rather than random GPS coordinates:
     * If start and stop were chosen from random GPS coordinates, the maximum latency found would be dependent on luck when running a random number generator. This would not accurately represent the maximum latency in a given network configuration. Hence, start and stop should be nodes.
 -	The original paper on [Yen's k-shortest-path algorithm](https://en.wikipedia.org/wiki/Yen%27s_algorithm) (used in the compute_mesp() function) can be found [here](https://people.csail.mit.edu/minilek/yen_kth_shortest.pdf)
-- `user_line_endpoints` (optional dictionary) = a dictionary where each key is a line_id (e.g. "bus_1")
+- `user_line_endpoints` (optional) = a dictionary where each key is a line_id (e.g. "bus_1")
   and each value is a tuple (A, B), where A and B are node IDs in G that define the start and
   end of that transport line. If a given line_id is not present in this dictionary, A and B
   for that line are selected randomly. Validation that the user either supplies both
@@ -40,7 +40,7 @@ function main(G, modes: dict, N, M, X, Y, user_line_endpoints=None):
     all_line_candidates = {} 
 
     for mode in modes:
-        all_line_candidates[mode] = []
+        all_line_candidates[mode] = {}
 
         for each line_id in modes[mode]:
             line_candidates = []
@@ -52,7 +52,7 @@ function main(G, modes: dict, N, M, X, Y, user_line_endpoints=None):
                     (A, B) = select_random_nodes(G, X, mode)
                 path = compute_mesp (G, A, B)
                 line_candidates.append(path)
-            all_line_candidates[mode].append(line_candidates)
+            all_line_candidates[mode][line_id] = line_candidates
 
     all_network_configurations = generate_network_configurations(all_line_candidates)
 
@@ -68,7 +68,7 @@ function main(G, modes: dict, N, M, X, Y, user_line_endpoints=None):
             path = rustworkx.astar_shortest_path(G, origin, destination, edge_cost_fn, estimate_cost_fn)
             latency = calculate_path_latency(G, path, transfer_penalty)        
     
-        if latency > max_latency:
+            if latency > max_latency:
                 max_latency = latency
 
         if max_latency < best_latency:
@@ -145,7 +145,7 @@ Since this is an NP-hard problem, we will eventually need to modify this functio
 '''
     # Create all network combinations by picking one candidate per line per mode
     # all_line_candidates[mode][line_id] is the list of candidate paths for that line
-    return cartesian_product_of(all_line_candidates[mode][line_id] for each mode and line)
+    return cartesian_product_of(all_line_candidates[mode][line_id] for each mode and line_id)
 ```
 
 ### generate_od_pairs()
