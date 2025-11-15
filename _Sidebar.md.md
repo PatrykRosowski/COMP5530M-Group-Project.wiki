@@ -12,6 +12,8 @@
 - Week 7
   - [Meeting 5](Meeting-5)
   - [Components and modules proposal 11.11.2025](Components-and-modules-proposal-11.11.2025)
+- Week 8
+  - [Updated algorithm pseudocode 15.11.2025](Updated-algorithm-pseudocode-15.11.2025)
 
 # Technical Details
 - [Version Control](Git-Convention)
