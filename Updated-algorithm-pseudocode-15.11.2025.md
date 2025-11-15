@@ -32,6 +32,7 @@
 
 <details>
 <summary><strong>Definitions and assumptions</strong></summary>
+
 -	`G` = a directed graph of vertices (existing public transport stops) and edges (connections between stops, with weights representing time of travel).
 - `G_street` = a separate street-level graph (e.g. built using OSMnx) used to translate
   abstract network paths into real road polylines for map display. It is passed into main()
@@ -63,7 +64,7 @@
 </details>
 
 <details>
-<summary><strong>Things to potentially keep in mind for later versions</summary></strong>
+<summary><strong>Things to potentially keep in mind for later versions</strong></summary>
 - Points `A` and `B` may have to be limited to specific parts of the city with a larger population 
 - We may have to limit which parts of the city the path can go through so that we don't get an unnecessary overlap between two different lines
 - For larger values of N, we cannot evaluate every single network configuration, so we will eventually have to use some approximation algorithm within the `generate_network_configurations()` function
