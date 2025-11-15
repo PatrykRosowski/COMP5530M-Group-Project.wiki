@@ -258,10 +258,11 @@ function estimate_cost_fn(start, goal):
 ```
 
 ### translate_config_to_map_paths()
-
+```
 function translate_config_to_map_paths(G_street, config):
     '''
     Placeholder: converts the abstract network configuration 'config'
     into a list of polylines using G_street.
     '''
     return map_output
+```
