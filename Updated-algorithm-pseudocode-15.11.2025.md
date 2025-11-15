@@ -65,6 +65,7 @@
 
 <details>
 <summary><strong>Things to potentially keep in mind for later versions</strong></summary>
+
 - Points `A` and `B` may have to be limited to specific parts of the city with a larger population 
 - We may have to limit which parts of the city the path can go through so that we don't get an unnecessary overlap between two different lines
 - For larger values of N, we cannot evaluate every single network configuration, so we will eventually have to use some approximation algorithm within the `generate_network_configurations()` function
