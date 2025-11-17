@@ -5,6 +5,7 @@ Tom:
 
 
 Ungku:
+* Implementation of algorithm
 
 Patryk:
 * Proposal for the component/module architecture
