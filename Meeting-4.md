@@ -9,6 +9,7 @@ Tom:
 * Creating data extraction architecture, module files for easy plug-in.
 
 Ungku:
+* Implementing front end map display
 
 Patryk:
 * Written the initial pseudocode for our algorithm
@@ -39,6 +40,8 @@ Tom:
 * Test graph generation.
 
 Ungku:
+* Complete front end map display
+* Start writing the pseudocode into real code
 
 Patryk:
 * Improve the peudocode for `compute_mesp()` to improve its time complexity
