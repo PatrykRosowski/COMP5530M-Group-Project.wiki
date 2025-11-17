@@ -43,6 +43,8 @@ Tom:
 * Correct weightings for bus graph from distance to time
 
 Ungku:
+* Complete and extend pseudocode
+* Figure out way to translate our generated graph to real life road networks
 
 Patryk:
 * Extend the pseudocode to allow for:
