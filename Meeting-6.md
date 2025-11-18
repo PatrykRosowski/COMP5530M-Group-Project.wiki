@@ -1,0 +1,30 @@
+# Wednesday 19th November, 10:00-11:00
+
+## Done
+Tom:
+* Cleaned up code in files to make it more appropriate for use.
+* Added readme.md for data file
+* Made a graph to visualise the Python files and dependencies.
+
+Ungku:
+
+Patryk:
+
+Srinath:
+
+Matthew:
+
+## Discussion
+
+## Next Steps
+
+Tom:
+
+Ungku:
+
+Patryk:
+
+Srinath:
+
+Matthew:
+
