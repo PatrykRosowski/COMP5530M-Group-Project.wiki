@@ -5,6 +5,7 @@ Tom:
 * Cleaned up code in files to make it more appropriate for use.
 * Added readme.md for data file
 * Made a graph to visualise the Python files and dependencies.
+* Looking at using OSRM demo server for time calculations: https://github.com/Project-OSRM/osrm-backend/blob/master/docs/http.md
 
 Ungku:
 
