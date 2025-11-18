@@ -21,6 +21,12 @@ The following technologies were chosen for our implementation. Decisions are not
 ### Interface
 - REST API via JSON : A standard and stateless communication protocol to decouple the frontend and backend
 
+### Routing Engine
+In order to translate the public transport subgraph to a real world map, we need a routing engine to find the way between each nodes. Several routing engine are being considered.
+- [OSRM](https://project-osrm.org/): Online webserver written in C++ but must work around the rate limit (5 seconds per request)
+- [Graphhopper](https://github.com/graphhopper/graphhopper): Local webserver written in Java, public transport routing option available
+- [Valhalla](https://github.com/valhalla/valhalla): Local webserver written in C++, multi modal routing support
+
 ## System Architecture
 
 ## API Server
