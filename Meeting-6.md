@@ -10,6 +10,8 @@ Tom:
 Ungku:
 
 Patryk:
+* [Updated the algorithm pseudocode](https://github.com/PatrykRosowski/COMP5530M-Group-Project/wiki/Updated-algorithm-pseudocode-15.11.2025)
+    * The changes are listed at the top of the linked document
 
 Srinath:
 
