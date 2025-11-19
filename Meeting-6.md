@@ -34,6 +34,9 @@ Ungku:
 
 Patryk:
 * Send Dibyanan the Pseudocode, input, output and algorithm as early as possible.
+* Start looking into the data access logic and storage
+    * We may want to allow users to store the final result in the db
+    * We need to store our input graphs as GraphML files
 
 Srinath:
 
