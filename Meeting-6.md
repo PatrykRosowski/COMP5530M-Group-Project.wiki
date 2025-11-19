@@ -24,6 +24,7 @@ Tom:
 Ungku:
 
 Patryk:
+* Send Dibyanan the Pseudocode, input, output and algorithm as early as possible.
 
 Srinath:
 
