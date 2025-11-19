@@ -69,6 +69,7 @@
 - We may have to limit which parts of the city the path can go through so that we don't get an unnecessary overlap between two different lines
 - For larger values of N, we cannot evaluate every single network configuration, so we will eventually have to use some approximation algorithm within the `generate_network_configurations()` function
 - When checking the eccentricity of a candidate path for a specific transport line, we might have to pre-process the nodes list and limit them to only the most important landmarks. For a high number of nodes, path searching between all nodes and the candidate path may take a huge amount of time and memory. But for small MVP, we can stick to running Dijkstra for all nodes.
+- Similarly, when running `compute_least_eccentric_path()`, we may eventually want to limit the nodes from which a path's eccentricity is measured only to neighbouhoods that are most important for a specific transport line.
 - The current version of the `compute_least_eccentric_path()` function is highly unoptimised and will require more work to reduce its time complexity. 
 </details>
 
