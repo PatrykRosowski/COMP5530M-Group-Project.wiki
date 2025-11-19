@@ -20,6 +20,8 @@ Matthew:
 * Next meeting with Dibyanan is on the 10th December at 11:00am, so in 3 weeks.
 * Book a room in Bragg building on the 10th December. (2.10 Bragg building)
 * Get scoping document completed to show Dibyanan on the 10th December.
+* How to use time as edge weights, including time consistency.
+* Interface for visualisation, to see which routes have been selected.
 
 ## Next Steps
 
