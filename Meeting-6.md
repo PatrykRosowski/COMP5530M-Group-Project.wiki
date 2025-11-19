@@ -25,6 +25,8 @@ Matthew:
 
 Tom:
 * Store networkx graph as a file when ran
+* Continue on with using time as edge weights and do some more research into that
+* Have a meeting on Friday with Srinath for graph generation
 
 Ungku:
 
