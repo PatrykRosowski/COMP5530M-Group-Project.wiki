@@ -24,6 +24,7 @@ Matthew:
 ## Next Steps
 
 Tom:
+* Store networkx graph as a file when ran
 
 Ungku:
 
