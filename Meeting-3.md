@@ -11,6 +11,7 @@ Tom:
 * Look at indexing methods.
 
 Ungku:
+* Draft technical implementation details and git conventions.
 
 Srinath:
 
