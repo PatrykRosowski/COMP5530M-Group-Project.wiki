@@ -17,6 +17,8 @@ Matthew:
 
 ## Discussion
 
+* Next meeting with Dibyanan is on the 10th December at 11:00am, so in 3 weeks.
+
 ## Next Steps
 
 Tom:
