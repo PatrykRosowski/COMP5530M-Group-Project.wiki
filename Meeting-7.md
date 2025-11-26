@@ -6,6 +6,14 @@ Tom:
 Ungku:
 
 Patryk:
+- Re-wrote the algorithm pseudocode to include clear statements of input, output and description of a function
+- Sent it out to Dibyayan along with an example input graph that we use for testing
+- Reached out to Rafael to find out if we get to meet our assessor
+    - Answer: We do not
+- Started looking into data access logic and storage
+	- Decided that it's difficult without knowing the user story
+	- Prepared a set of questions we need to consider when writing the user story
+	- User story (summarised) could potentially be included in the scoping document and also sent to our supervisor
 
 Srinath:
 
@@ -34,6 +42,8 @@ Tom:
 Ungku:
 
 Patryk:
+- Look into whether there is a Python library that makes it easy to store final results visualisation as an image file
+- Write a user story proposal describing a typical use of our software
 
 Srinath:
 
