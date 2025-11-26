@@ -15,6 +15,8 @@
 - Week 8
   - [Meeting 6](Meeting-6)
   - [Updated algorithm pseudocode 15.11.2025](Updated-algorithm-pseudocode-15.11.2025)
+- Week 9
+  - [Meeting 7](Meeting-7)
 
 # Technical Details
 - [Version Control](Git-Convention)
