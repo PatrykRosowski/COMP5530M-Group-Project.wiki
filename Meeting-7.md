@@ -38,14 +38,19 @@ Might be complicated, but could have a look into.
 ## Next Steps
 
 Tom:
+* Merge time weights into main
+* Scope: Project schedule onwards
 
 Ungku:
+* Scope: Deliverables
 
 Patryk:
 - Look into whether there is a Python library that makes it easy to store final results visualisation as an image file
 - Write a user story proposal describing a typical use of our software
+- Scope: Aims and Objectives
 
 Srinath:
+- Scope: Introduction
 
 Matthew:
 
