@@ -45,8 +45,8 @@ Ungku:
 * Scope: Deliverables
 
 Patryk:
-- Look into whether there is a Python library that makes it easy to store final results visualisation as an image file
-- Write a user story proposal describing a typical use of our software
+- Look into whether there is a Python library that makes it easy to store a final results visualisation as an image file
+- Write a user story proposal describing the typical use of our software
 - Scope: Aims and Objectives
 
 Srinath:
