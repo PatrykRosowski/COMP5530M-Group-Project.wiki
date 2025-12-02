@@ -6,7 +6,7 @@ Tom:
 Ungku:
 
 Patryk:
-- Wrote the proposal for a user story
+- Wrote the user story proposal
 - Looked into whether it's possible to take screenshots of results in React + Leaflet front end
 
 Srinath:
