@@ -17,6 +17,8 @@
   - [Updated algorithm pseudocode 15.11.2025](Updated-algorithm-pseudocode-15.11.2025)
 - Week 9
   - [Meeting 7](Meeting-7)
+- Week 10
+  - [User Story Proposal](User-Story-Proposal)
 
 # Technical Details
 - [Version Control](Git-Convention)
