@@ -19,6 +19,8 @@
   - [Meeting 7](Meeting-7)
 - Week 10
   - [User Story Proposal](User-Story-Proposal)
+  - [Meeting 8](Meeting-8)
+
 
 # Technical Details
 - [Version Control](Git-Convention)
