@@ -1,4 +1,5 @@
 # Planning
+## Semester 1
 - Week 3
   - [Meeting 1](Meeting-1)
 - Week 4
@@ -22,6 +23,9 @@
   - [Meeting 8](Meeting-8)
 - Week 11
   - [Meeting 9](Meeting-9)
+
+## Semester 2
+- Week 1
 
 
 # Technical Details
