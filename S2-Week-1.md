@@ -18,6 +18,8 @@ Matthew:
 ## Next Steps
 
 Tom:
+* Change testing to Harrogate
+* Then look at Manchester and adding Trams
 
 Ungku:
 
