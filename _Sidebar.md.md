@@ -26,6 +26,7 @@
 
 ## Semester 2
 - Week 1
+  - [Meeting 1](S2 Week 1)
 
 
 # Technical Details
