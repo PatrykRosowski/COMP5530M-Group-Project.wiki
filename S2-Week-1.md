@@ -27,5 +27,7 @@ Ungku:
 Patryk:
 
 Srinath:
+* Investigate Harrogate XML dataset
+* Convert data to project-usable format (NetworkX/GraphML?) [Potentially by Friday]
 
 Matthew:
