@@ -20,7 +20,8 @@ Matthew:
 ## Next Steps
 
 Tom:
-- Apply Delauney Triangulation to generate a fully connected map
+* Apply Delauney Triangulation to generate a fully connected map
+* Change weight function
 
 Ungku:
 
