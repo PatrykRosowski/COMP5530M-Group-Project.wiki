@@ -20,6 +20,7 @@ Matthew:
 ## Next Steps
 
 Tom:
+- Apply Delauney Triangulation to generate a fully connected map
 
 Ungku:
 
