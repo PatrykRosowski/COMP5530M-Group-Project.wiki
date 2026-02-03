@@ -1,0 +1,30 @@
+# Tuesday 27th January, 10:00-11:00
+
+## Done
+Tom:
+* Added Harrogate as the test map
+* Looked into Delauney Triangulation
+
+Ungku:
+
+Patryk:
+
+Srinath:
+
+Matthew:
+
+## Discussion
+
+- [Link to the shared scoping document](https://www.overleaf.com/project/6926cd47185f16c9a8041222)
+
+## Next Steps
+
+Tom:
+
+Ungku:
+
+Patryk:
+
+Srinath:
+
+Matthew:
