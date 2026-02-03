@@ -8,7 +8,8 @@ Tom:
 Ungku:
 
 Patryk:
-
+* Created the [repository](https://github.com/PatrykRosowski/COMP5530M-Group-Project-Report) for our report document
+* Wrote the merging, branching, versioning strategy [proposal](https://github.com/PatrykRosowski/COMP5530M-Group-Project-Report/blob/main/README.md)
 Srinath:
 
 Matthew:
