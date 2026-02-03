@@ -1,4 +1,4 @@
-# Tuesday 27th January, 10:00-11:00
+# Tuesday 3rd February, 10:00-11:00
 
 ## Done
 Tom:
