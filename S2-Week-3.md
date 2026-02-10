@@ -19,6 +19,8 @@ Matthew:
 ## Next Steps
 
 Tom:
+* Minimum distance as edge weights
+* Add edge weight times
 
 Ungku:
 
