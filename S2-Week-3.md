@@ -9,8 +9,10 @@ Ungku:
 
 Patryk:
 
-
 Srinath:
+* Storage of Bus Stop data and Bus Routes data in JSON files
+* Creation of functions to conveniently view and analyze the bus data
+* Uploading data and files to GitHub and merging into min branch
 
 Matthew:
 
@@ -27,5 +29,7 @@ Ungku:
 Patryk:
 
 Srinath:
+* View whether coordinate data between bus stops plotted on a map traces bus path along roads
+* Converting JSON data into a viewable bus-stop map
 
 Matthew:
