@@ -10,7 +10,11 @@ Ungku:
 Patryk:
 * Created the [repository](https://github.com/PatrykRosowski/COMP5530M-Group-Project-Report) for our report document
 * Wrote the merging, branching, versioning strategy [proposal](https://github.com/PatrykRosowski/COMP5530M-Group-Project-Report/blob/main/README.md)
+
 Srinath:
+* Completed analysis of Harrogate dataset
+* Primary extraction of XML data, and conversion to JSON format
+* Storage of Bus Stop data in JSON file
 
 Matthew:
 
@@ -29,5 +33,7 @@ Ungku:
 Patryk:
 
 Srinath:
+* Extracting route-data information
+* Upload data and python files to github
 
 Matthew:
