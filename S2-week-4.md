@@ -10,6 +10,9 @@ Ungku:
 Patryk:
 
 Srinath:
+- integrated Harrogate dataset data with bus-graph and map generation code
+- acquired AccessNode data for bus stops (using ATCO code, using common name runs into issues)
+- compared graph generation of using dataset vs using area code and all available bus stops obtained using naptan api
 
 Matthew:
 
@@ -26,5 +29,7 @@ Ungku:
 Patryk:
 
 Srinath:
+- configuring edges between bus stops based on route data
+- generate visual maps/graph-plots for bus routes
 
 Matthew:
