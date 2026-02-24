@@ -33,6 +33,8 @@
   - [Meeting 3](S2-Week-3)
 - Week 4
   - [Meeting 4](S2-Week-4)
+- Week 5
+  - [Meeting 5](S2-Week-5)
 
 
 # Technical Details
