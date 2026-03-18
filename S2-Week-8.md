@@ -21,6 +21,15 @@ Matthew:
 
 ## Discussion
 
+<img alt="image" src="https://github.com/user-attachments/assets/96e1220b-78b9-422b-96ae-2b6d204d20cc" />
+
+Current solution inputs the graph, starting node and destination node all as type AccessNode; <br>
+-> Right side of the whiteboard shows how each AccessNode stores edges within attribute AccessNode.Nearby <br>
+-> This is done using a tuple of (AccessNode, mode_of_transport, transport_route_id)
+
+The rest of the whiteboard is rough work of how the solution will input the 2 random points (from heatmap data), include them as AccessNodes in the graph, and only then generate walking paths <br>
+Note: this is done because the randomly generated input coordinates are not bus stops, and hence are disconnected from the transport network. Upon adding them as (disconnected) AccessNodes to the transport graph, then the walking-path generation will be made to ensure possible walking paths are generated from the start and end points to nearby bus stops.
+
 ## To Do Before Deadline
 * Add trams to the mode of transport
 * Frontend development
